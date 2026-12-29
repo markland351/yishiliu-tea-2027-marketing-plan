@@ -10,6 +10,6 @@
 ## 结构
 
 一案三定（魂/骨/肉）→ 三问（本相/知音/传声）→ 四季二十四节气 → 天时/地利/人和 → 寸心。
-![Uploading house.jpg…]()
+<img width="1126" height="754" alt="image" src="https://github.com/user-attachments/assets/869fc75a-a3a3-43ec-9c95-e1f7a393ae77" />
 
 成都 · 武侯区江天路2号附6号（安顺廊桥对面）
